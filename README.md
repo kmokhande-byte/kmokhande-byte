@@ -248,7 +248,9 @@
 
 | Repository | Description | Stack | Updated |
 | :--- | :--- | :---: | :---: |
-| [**unified-memory-bot**](https://github.com/kmokhande-byte/unified-memory-bot) | Unified, selective SQLite + FTS5 + vector memory engine for A… | `Python` · ⭐ 0 | 2026-12-11 |
+| [**build-autonomous-browser-agent-python**](https://github.com/kmokhande-byte/build-autonomous-browser-agent-python) | Built with ML AI Code | `Python` · ⭐ 0 | 2026-12-17 |
+| [**build-real-time-desktop-cursor-agent**](https://github.com/kmokhande-byte/build-real-time-desktop-cursor-agent) | Built with ML AI Code | `Python` · ⭐ 0 | 2026-12-17 |
+| [**unified-memory-bot**](https://github.com/kmokhande-byte/unified-memory-bot) | Unified, selective SQLite + FTS5 + vector memory engine for A… | `Python` · ⭐ 0 | 2026-12-17 |
 | [**VisageTrace**](https://github.com/kmokhande-byte/VisageTrace) | Public footprint tracing, facial similarity lookup, and keyle… | `Python` · ⭐ 1 | 2026-11-27 |
 | [**StickerBridgeApp**](https://github.com/kmokhande-byte/StickerBridgeApp) | Android sticker pack app for WhatsApp built with Java, Androi… | `Java` · ⭐ 0 | 2026-11-22 |
 | [**ProVpn**](https://github.com/kmokhande-byte/ProVpn) | ProVPN is a privacy-focused VPN project that secures internet… | ⭐ 0 | 2026-06-13 |
