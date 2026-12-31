@@ -1,5 +1,9 @@
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e293b,100:2563eb&height=190&section=header&text=Krishna%20Mokhande&fontSize=42&fontColor=f8fafc&fontAlignY=38&desc=Systems%20%26%20AI%20Agent%20Engineering%20%E2%80%A2%20IIT%20Delhi&descAlignY=62&descSize=16&animation=fadeIn" alt="Krishna Mokhande Header" />
+<br/>
+  <a href="https://github.com/kmokhande-byte">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2600&pause=1000&color=7AA2F7&center=true&vCenter=true&width=720&lines=Engineering+Undergrad+%40+IIT+Delhi;Full-Stack%2C+Java%2FAndroid+%26+Desktop+Systems;3D+Motion+%26+Creative+Tech+(Blender+%2B+Remotion);Self-Hosted+AI+%26+Open-Source+Tooling+Builder" alt="Typing Tagline" />
+</a>
 </div>
 
 <div align="center">
